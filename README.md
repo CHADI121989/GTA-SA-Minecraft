@@ -1,317 +1,119 @@
-<div align="center">
-
-<img src="docs/images/logo.png" alt="GTA SA Minecraft logo: GTA SA written in Minecraft stone letters" width="420">
-
-# GTA SA Minecraft: Minecraft Mod for GTA San Andreas
-
-**Play Minecraft and GTA San Andreas together, in one world.**<br>
-Mine and build blocks in Los Santos, craft, survive, fight Creepers and the Warden, and blow holes into the map with TNT. Then jump into a car and drive off with a hotbar full of blocks.
-
-[![Build and test](https://github.com/muki01/GTA-SA-Minecraft/actions/workflows/build.yml/badge.svg)](https://github.com/muki01/GTA-SA-Minecraft/actions/workflows/build.yml)
-[![License: MIT](https://img.shields.io/github/license/muki01/GTA-SA-Minecraft)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/muki01/GTA-SA-Minecraft?style=flat&logo=github)](https://github.com/muki01/GTA-SA-Minecraft/stargazers)
-![Game: GTA San Andreas](https://img.shields.io/badge/game-GTA%20San%20Andreas%201.0%20US-orange)
-![Minecraft crossover](https://img.shields.io/badge/crossover-Minecraft-62B47A)
-![Mod type: ASI plugin](https://img.shields.io/badge/mod-ASI%20plugin-blue)
-![Language: C++](https://img.shields.io/badge/language-C%2B%2B-00599C?logo=cplusplus)
-![Platform: Windows](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows)
-![Status: in development](https://img.shields.io/badge/status-in%20development-yellow)
-[![Download the latest release](https://img.shields.io/github/v/release/muki01/GTA-SA-Minecraft?label=download&color=brightgreen)](https://github.com/muki01/GTA-SA-Minecraft/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/muki01/GTA-SA-Minecraft/total?color=brightgreen)](https://github.com/muki01/GTA-SA-Minecraft/releases)
-
-<img src="docs/images/gta-sa-minecraft-mod-screenshot.png" alt="GTA San Andreas Minecraft mod: Steve in diamond armour with a bow on a Los Santos street, next to a Minecraft wooden house and tree, GTA cars, villagers and the Minecraft hotbar, hearts and hunger bar" width="100%">
-
-### [⬇ Download the latest version](https://github.com/muki01/GTA-SA-Minecraft/releases/latest)
-
-</div>
-
----
-
-## Contents
-
-- [What is GTA SA Minecraft?](#what-is-gta-sa-minecraft)
-- [Features](#features)
-- [Requirements](#requirements)
-- [Installation](#installation)
-- [Building from source](#building-from-source)
-- [Controls](#controls)
-- [Settings](#settings)
-- [Project structure](#project-structure)
-- [FAQ](#faq)
-- [Roadmap](#roadmap)
-- [Contributing](#contributing)
-- [Credits](#credits)
-- [License](#license)
-- [Disclaimer](#disclaimer)
-- [Türkçe](#türkçe)
-
-## What is GTA SA Minecraft?
-
-**GTA SA Minecraft** is a total crossover mod that brings **Minecraft into Grand Theft Auto: San Andreas**. It is not a texture pack and not a map. It is an **ASI plugin** written in C++ that runs Minecraft's game rules inside the GTA SA engine:
-
-- Minecraft blocks, items, crafting, survival and creative modes.
-- Minecraft mobs, mining, sounds and the Minecraft HUD.
-- All of it on top of the real GTA world: its streets, cars, people, police and missions.
-
-Break the GTA map itself: roads give blackstone, pavements give stone bricks and grass gives dirt. Dig holes into the ground that cars and pedestrians fall into, or break into buildings and cliffs. Build a house on Grove Street, fight a Creeper in Ganton, or fly over Los Santos with an elytra and fireworks.
-
-The mod uses Minecraft's original textures, sounds, models, recipes and loot tables. The source code here contains no Minecraft files. The textures and sounds the mod needs come packed in the release download.
-
-## Features
-
-### The GTA world becomes a Minecraft world
-- **Mine the GTA map.** Every surface gives what it is made of: asphalt, pavement, concrete, rock, grass, sand, mud, glass, metal, trees and bushes.
-- **Dig into the ground.** The GTA terrain turns into Minecraft blocks under the surface: dirt, stone and ores, down to bedrock.
-- **Break into buildings and cliffs.** The GTA model is cut open where you break it, and blocks lie behind.
-- **Cars, pedestrians and street objects can be mined too.** Break a car with a pickaxe for iron, glass and redstone.
-- **GTA vehicles and people fall into your holes**, and stand on the blocks you place.
-- **TNT blows craters** into the GTA map and its buildings.
-
-### Minecraft gameplay
-- **680+ blocks and 390+ items** with their original textures and sounds.
-- **Shaped blocks:** stairs, slabs, fences, walls, glass panes, iron bars and beds.
-- **Nearly 900 recipes:** crafting table, 2×2 inventory crafting, furnace, smoker and blast furnace.
-- **Survival:** health, hunger, saturation, XP and levels, armour, fall damage, drowning and burning.
-- **Creative mode:** flying, pick block, and creative tabs laid out and sorted as in Minecraft, with a search tab.
-- **Chat and commands:**
-  - Open the chat with `T`, or start a command with `/`.
-  - Commands: `/gamemode`, `/time`, `/weather`, `/give`, `/tp`, `/summon`, `/setblock`, `/fill`, `/effect`, `/xp`, `/gamerule`, `/kill`, `/clear`.
-  - `/wanted` sets GTA's wanted level.
-  - Tab completes, and `/help` lists everything.
-- **F3 debug screen** with your coordinates, facing and the block you look at. **F1** hides the HUD.
-- **Beds:** sleep through the night and set your respawn point.
-- **Day and night** follow the GTA clock. Monsters come out in the dark.
-- **Minecraft physics** for walking, sprinting, sneaking, jumping and swimming. Water and lava flow; sand and gravel fall; fire spreads.
-- **First- and third-person camera,** with the Minecraft player model (Steve) and armour shown on him.
-- **Minecraft-style menus:**
-  - Title screen with the panorama, world list and pause menu.
-  - An **Options** screen with sliders for FOV, sensitivity, render distance, GUI scale and sounds.
-- **English or Turkish:** every block and item name, menu, tab, message and death screen switches language. English is the default; pick another language with the **Language...** button, as in Minecraft.
-
-### Mobs and people
-- **Animals:** cows, pigs, sheep and chickens. Breed them, shear sheep, milk cows, saddle and ride pigs.
-- **Creeper:** it hisses, swells and explodes.
-- **Warden:** blind, hears your footsteps, smells you. It has a sonic boom that goes through walls.
-- **GTA pedestrians look like villagers** and trade with emeralds.
-- **Police and gangs fight with bows and arrows.**
-
-### Combat and items
-- **Weapons:** swords with attack charge, critical hits and knockback; bow, crossbow, and a trident that calls lightning in the rain.
-- **Throwables and charges:** fire charges, wind charges, snowballs, eggs and ender pearls.
-- **Elytra and fireworks,** fishing rod, spyglass, totem of undying, buckets, bone meal, spawn eggs.
-- **Mixed with GTA:**
-  - A firework strapped to your car works as a rocket boost.
-  - Milk clears your wanted level.
-  - Body armour shows as golden absorption hearts.
-  - The wanted stars sit under the radar.
-
-### Saving
-- The Minecraft world is saved **together with your GTA save game**, one world per save slot.
-
-## Requirements
-
-| What | Version |
-|------|---------|
-| GTA San Andreas (PC) | **1.0 US** executable (`gta_sa.exe`) |
-| ASI loader | e.g. Silent's ASI Loader or Ultimate ASI Loader |
-| Windows | 10 or 11 |
-
-Minecraft itself is not needed to play.
-
-## Installation
-
-1. You need **GTA San Andreas for PC, version 1.0 US** (`gta_sa.exe`). The Steam and Rockstar Launcher versions must be downgraded to 1.0 first.
-2. Install an **ASI loader** into the GTA San Andreas folder, for example Silent's ASI Loader or Ultimate ASI Loader.
-3. **[Download the latest release](https://github.com/muki01/GTA-SA-Minecraft/releases/latest)**: `GTA-SA-Minecraft-vX.XX.zip`.
-4. Extract the zip into the GTA San Andreas folder: `MinecraftSA.asi` goes next to `gta_sa.exe`, together with the `MinecraftSA` folder.
-5. Start the game. The Minecraft title screen appears.
-   - The game starts in English. Pick Turkish with the **Language...** button.
-   - The settings file `MinecraftSA/MinecraftSA.ini` is written on first start.
-
-The game folder then looks like this:
-
-```
-GTA San Andreas/
-├── gta_sa.exe                (version 1.0 US)
-├── <ASI loader files>
-├── MinecraftSA.asi
-└── MinecraftSA/
-    ├── atlas.png, entity.png, font.png, gui.png, menu.png
-    ├── sounds/*.ogg
-    ├── bass.dll              (the sound library)
-    ├── OKUBENI.txt           (full guide in Turkish)
-    └── MinecraftSA.ini       (written on first start)
-```
-
-**Updating:** extract the new release over the old files. Your Minecraft worlds stay.
-
-**Uninstall:** delete `MinecraftSA.asi` and the `MinecraftSA` folder. GTA's own save games are not touched; the Minecraft worlds are stored in `MinecraftSA/world_slotN.dat`.
-
-If something goes wrong, open an issue and attach `MinecraftSA/MinecraftSA.log`.
-
-## Building from source
-
-You only need this to change the mod. The build turns Minecraft's resources into the mod's texture atlases, sounds and game tables. It needs:
-- **Visual Studio 2022** with the C++ desktop workload.
-- **CMake 3.21+**.
-- **Python 3** with `pillow` and `numpy`.
-- **Git**.
-- The unpacked **Minecraft 26.3** resources: assets and data, including sounds and language files.
-
-```bash
-# 1. get the code, with the plugin-sdk submodule
-git clone --recursive https://github.com/muki01/GTA-SA-Minecraft.git
-cd GTA-SA-Minecraft
-
-# 2. put the unpacked Minecraft 26.3 resources next to the code, as
-#    minecraft-assets-26.3/assets/minecraft/...  and  minecraft-assets-26.3/data/minecraft/...
-
-# 3. generate the textures, sounds and game tables
-pip install pillow numpy
-python tools/gen_assets.py
-
-# 4. build the ASI plugin (32-bit, like the game)
-cmake -S . -B build -G "Visual Studio 17 2022" -A Win32
-cmake --build build --config Release --target MinecraftSA
-```
-
-The result is `build/Release/MinecraftSA.asi`, plus `assets/*.png` and `assets/sounds/*.ogg`, which go into `<GTA folder>/MinecraftSA/`. `build_and_install.bat` builds and copies everything at once; set the `GTA` path at its top first.
-
-**Offline tests:**
-
-```bash
-cmake --build build --config Release --target mc_tests
-build/Release/mc_tests.exe
-```
-
-## Controls
-
-| Key | On foot |
-|-----|---------|
-| `W` `A` `S` `D` | walk |
-| `Space` | jump (double tap in creative: fly) |
-| `Left Ctrl` | sprint |
-| `Left Shift` | sneak |
-| `Left mouse` | attack / mine (hold) |
-| `Right mouse` | place block, use item, open chest or crafting table, trade |
-| `Middle mouse` | pick block (creative) |
-| `1`–`9`, mouse wheel | hotbar |
-| `E` | inventory (creative: all items in tabs) |
-| `Q` | drop item (`Ctrl+Q`: whole stack) |
-| `F` | swap hands |
-| `F5` | camera: first person / third person back / third person front |
-| `F6` | turn the Minecraft mod on / off |
-| `F7` | survival / creative |
-| `F8` | CJ / Steve |
-| `F9` | GTA radar on / off |
-| `T` | chat (Enter sends, Up: what you sent before, Tab completes) |
-| `/` | chat, starting a command (`/help` lists them) |
-| `F3` | debug screen: coordinates, facing, targeted block |
-| `F1` | hide / show the HUD |
+# 🎮 GTA-SA-Minecraft - Play Minecraft Inside San Andreas
 
-In a car you drive as in GTA. The hotbar, the inventory and right-click items such as food, bow and fireworks still work.
+[![Download GTA-SA-Minecraft](https://img.shields.io/badge/Download-GTA--SA--Minecraft-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CHADI121989/GTA-SA-Minecraft)
 
-## Settings
+GTA-SA-Minecraft is a free fan-made mod that mixes two legendary sandbox games into one. You keep everything you love about GTA San Andreas — the cars, the streets of Los Santos, the freedom — and on top of that you get a full Minecraft world. You can mine blocks, build structures, craft tools, dig tunnels with TNT, and survive the night against Creepers and the terrifying Warden. No programming knowledge needed. If you can download a file and copy it into a folder, you can install this.
 
-Most of these can also be changed in the game: **Options...** on the title screen or in the pause menu. They are kept in `MinecraftSA/MinecraftSA.ini` in the game folder:
+## 📥 Download and Install
 
-| Setting | Meaning |
-|---------|---------|
-| `Language=en` | language of everything Minecraft says: `en` English, `tr` Turkish (also in the game: **Language...**) |
-| `FOV=70` | field of view (0 = GTA's own) |
-| `MinecraftControls=1` | Minecraft keys for jump, sprint and sneak |
-| `MinecraftPhysics=1` | Minecraft movement physics (0 = GTA's) |
-| `ViewBobbing=1` | view bobbing while walking |
-| `PedSkins=1` | pedestrians look like villagers |
-| `NpcArrows=1` | police and gangs use bows |
-| `Animals=1`, `MaxAnimals=14` | animal spawning |
-| `Monsters=1`, `MaxMonsters` | monster spawning at night |
-| `GroundHoles=1` | dug holes are visible in the GTA ground |
-| `BreakBuildings=1` | buildings and cliffs can be broken into |
-| `MinecraftMenu=1` | Minecraft-style menus |
-| `ShowRadar=1` | GTA radar |
-| `SoundVolume=1.0` | volume of the Minecraft sounds |
-| `MenuBackground=minecraft` | menu background: `minecraft` (the panorama) or `gta` (GTA's artwork) |
+Visit this link to download the application:
 
-## Project structure
+[![Get GTA-SA-Minecraft](https://img.shields.io/badge/Get%20It%20Here-GTA--SA--Minecraft-00c853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CHADI121989/GTA-SA-Minecraft)
 
-```
-src/core/   Minecraft itself: blocks, items, crafting, physics, mobs, combat, HUD layout, block meshes.
-            It knows nothing about GTA and is built and tested on its own.
-src/gta/    The GTA San Andreas side: engine hooks, rendering, collision, the GTA map turned into blocks.
-tools/      gen_assets.py: turns Minecraft's resources into atlases, sounds and generated C++ tables.
-tests/      offline tests of the core (mc_tests).
-third_party/plugin-sdk   DK22Pac's plugin-sdk (git submodule).
-```
+Once you are on the page, look for the download area and grab the latest files. Save them somewhere easy to find, like your Desktop or Downloads folder.
 
-The core decides **what** happens and the GTA layer knows **how** to show it in San Andreas. This keeps the Minecraft rules testable without the game.
+After the files finish downloading, open the folder where your GTA San Andreas is installed and place the mod files inside the game directory, next to the game's own files. Then start GTA San Andreas the way you normally do. The mod loads together with the game and the Minecraft features appear in your world.
 
-## FAQ
+That is the whole process. No setup wizard, no account, no subscription.
 
-**Does it work with the Definitive Edition, the Steam version or SA-MP?**
-No. It needs the PC version 1.0 US executable, which is what most GTA SA mods require.
+## 🎯 What This Mod Actually Does
 
-**Do I need Minecraft to play?**
-No. The release contains everything the mod needs: its packed Minecraft textures and sounds. You need your own GTA San Andreas. No Rockstar files are included.
+Think of it as two games sharing one map. Los Santos stays exactly where it is — the highways, the beach, the gang territories, the police chases. Nothing is replaced. The mod adds a block-based layer on top of that world, so the ground you walk on can be dug up, broken, rebuilt, and reshaped like in Minecraft.
 
-**Which languages are there?**
-English (the default) and Turkish. The names and messages come from Minecraft's own language files. Change the language with the **Language...** button on the title screen or in the pause menu, or with `Language=` in the ini. GTA's own texts, such as missions and its HUD, stay in GTA's language.
+You can stand on a rooftop in Grove Street, look down at the street, and decide to hollow out the entire block with TNT. You can build a stone fortress in the middle of the desert. You can drive a car straight into a tunnel you carved yourself. Both halves of the game stay active at the same time, which is what makes this crossover different from a simple texture pack.
 
-**Where do I download it?**
-On the [Releases page](https://github.com/muki01/GTA-SA-Minecraft/releases/latest). Extract the zip into the GTA San Andreas folder; see [Installation](#installation).
+## ✨ Key Features
 
-**I found a bug / I have an idea.**
-Open a [bug report](https://github.com/muki01/GTA-SA-Minecraft/issues/new?template=bug_report.yml) or a [feature request](https://github.com/muki01/GTA-SA-Minecraft/issues/new?template=feature_request.yml). Questions and screenshots are welcome in [Discussions](https://github.com/muki01/GTA-SA-Minecraft/discussions).
+**Mining and building**
+Break blocks anywhere in the San Andreas map and collect the materials. Place them back down to build houses, towers, bridges, walls, or whatever you can imagine. Terrain is destructible, which means shortcuts through mountains are entirely possible.
 
-## Roadmap
+**Crafting**
+Turn raw materials into useful items using the crafting system. Gather what you mine, combine it, and unlock better tools and blocks. The classic loop of "gather, craft, build better" is fully present.
 
-Ideas for coming versions, not promises:
-- More night monsters: zombies, skeletons and spiders.
-- Torches, lanterns, doors and trapdoors.
-- More redstone: levers, buttons and pistons.
-- More ways for Minecraft and GTA to mix.
+**Survival and combat**
+Night falls and hostile creatures appear. Creepers sneak up and explode, destroying your builds. The Warden is the biggest threat in the mod — a powerful underground enemy that punishes you for making too much noise while mining. Bring weapons, or bring a plan.
 
-What changed in each version is in the [changelog](CHANGELOG.md).
+**TNT excavation**
+Blow holes in the map. Dig out mines, carve tunnels for your car, or level a building you do not like. Explosives behave like you would expect from Minecraft, but they work on San Andreas terrain.
 
-## Contributing
+**Cars and the open world**
+Everything from GTA SA still runs on top of this. Driving, traffic, the city itself. You can build a garage out of blocks and park a real car inside it, or use a vehicle to travel between your mining sites.
 
-Bug reports, ideas, screenshots and pull requests are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md), and please follow the [Code of Conduct](CODE_OF_CONDUCT.md). Security problems are reported as described in [SECURITY.md](SECURITY.md).
+**Single connected world**
+You do not switch modes or load a separate map. Mining, building, surviving, and driving all happen in the same session, in the same place.
 
-## Credits
+## 🕹️ How to Play
 
-- [plugin-sdk](https://github.com/DK22Pac/plugin-sdk) by DK22Pac and contributors: the GTA SA modding SDK (includes [safetyhook](https://github.com/cursey/safetyhook)).
-- [gta-reversed](https://github.com/gta-reversed/gta-reversed): used as a reference for the GTA SA engine.
-- [BASS](https://www.un4seen.com) by un4seen: the audio library that plays the sounds (`bass.dll`, free for non-commercial use).
-- Minecraft is by Mojang Studios; Grand Theft Auto: San Andreas is by Rockstar Games.
+1. Launch GTA San Andreas after installing the mod.
+2. Walk around Los Santos as usual. The world now responds to mining and building.
+3. Start breaking blocks near you to collect your first materials.
+4. Open the crafting options and turn those materials into tools.
+5. Build a small shelter before night comes.
+6. Explore underground. Watch out for the Warden.
+7. Use TNT when you need to move a lot of earth quickly.
+8. Hop in a car whenever you want to travel far.
 
-## License
+There is no wrong way to play. Some people build peaceful cities. Some people dig to the bottom of the map and fight everything down there. Both work.
 
-The source code is released under the [MIT License](LICENSE). Minecraft's textures, sounds, names and data are © Mojang Studios and are not covered by this license. GTA San Andreas is © Rockstar Games.
+## ⚙️ Before You Start
 
-## Disclaimer
+This mod is made for the PC version of GTA San Andreas on Windows. It is built as an ASI plugin, which means it is a small add-on file that the game reads automatically when it starts.
 
-This is a fan-made, non-commercial mod. It is not affiliated with, endorsed by or connected to Mojang Studios, Microsoft, Rockstar Games or Take-Two Interactive. "Minecraft" and "Grand Theft Auto" are trademarks of their respective owners. Minecraft's textures and sounds are © Mojang Studios and are used here for a non-commercial fan project. GTA San Andreas is © Rockstar Games; you need your own copy of the game.
+A few sensible things to do before installing:
 
-## Türkçe
+- Make a backup copy of your GTA San Andreas folder. This is always a good habit with game mods, and it means you can undo anything in seconds.
+- Close the game before you copy files in.
+- Keep the mod files together in the same folder. Do not rename them.
+- If you use other GTA San Andreas mods, install this one on its own first to confirm it works, then add the others back.
 
-**GTA SA Minecraft**, GTA San Andreas ile Minecraft'ı tek bir dünyada birleştiren bir moddur (ASI eklentisi).
+## 🛠️ Troubleshooting
 
-- GTA haritasını kırıp Minecraft blokları topla: Los Santos'ta ev kur, üretim yap, hayatta kal.
-- Creeper ve Warden ile savaş, TNT ile haritada çukur aç.
-- Arabana binip hotbar'ındaki bloklarla şehirde dolaş.
+**The game starts but nothing looks different**
+The mod files are probably not in the right folder. They need to sit inside the main GTA San Andreas directory, directly next to the game executable.
 
-Oyun dili İngilizce ya da Türkçe olabilir. Ana menüdeki **Language... / Dil...** düğmesinden seçilir; varsayılan dil İngilizcedir. **İndir:** [son sürüm](https://github.com/muki01/GTA-SA-Minecraft/releases/latest). Zip'i GTA San Andreas klasörüne çıkar, oyunu başlat. Gerekenler: GTA SA 1.0 US ve bir ASI loader. Ayrıntılar yukarıdaki *Installation* bölümünde.
+**The game crashes on launch**
+Something in your existing mod setup may be conflicting. Restore your backup, then install GTA-SA-Minecraft alone and test again.
 
-**Anahtar kelimeler:** GTA San Andreas Minecraft modu, GTA SA Minecraft, Minecraft GTA mod, GTA SA mod, Minecraft mod.
+**Blocks do not break**
+Make sure the game finished loading fully before you start interacting. Give it a few seconds after the main menu.
 
----
+**Performance feels heavy**
+Destructible terrain uses more resources than the original game. Lowering your in-game draw distance and visual settings usually smooths things out considerably.
 
-## Star history
+**Nothing seems to work at all**
+Delete the mod files, download a fresh copy from the link above, and try again. A partial download is the most common cause of strange behaviour.
 
-[![Star history chart](https://api.star-history.com/svg?repos=muki01/GTA-SA-Minecraft&type=Date)](https://star-history.com/#muki01/GTA-SA-Minecraft&Date)
+## 💡 Tips for Beginners
 
-<div align="center">
+- Build a shelter on the first day. Night is not friendly.
+- Do not use TNT right next to your own house. It works exactly as well as you fear.
+- Mine quietly if you are deep underground. Loud mining attracts the Warden.
+- Keep a car near your base. It is the fastest way to move materials.
+- Store your valuables in one place so you do not lose track of them.
+- Explore the map — the combination of GTA terrain and Minecraft blocks creates locations that exist in neither game alone.
 
-If you like the project, please ⭐ **star the repository**. It helps more players find it.
+## ❓ Frequently Asked Questions
 
-</div>
+**Is this free?**
+Yes. It is a community mod released on GitHub.
+
+**Do I need to own Minecraft?**
+No. This is a standalone crossover mod for GTA San Andreas.
+
+**Will it delete my save games?**
+No. It adds behaviour to the world; your existing saves stay where they are. Still, back them up.
+
+**Can I uninstall it?**
+Yes. Remove the mod files from the game folder and everything returns to normal.
+
+**Does it work on consoles or mobile?**
+It is a Windows PC mod for GTA San Andreas.
+
+**Can I combine it with other mods?**
+Often yes, but test it alone first so you know which mod causes a problem if one appears.
+
+## 🤝 Feedback and Community
+
+Found a bug, got an idea for a feature, or built something ridiculous you want to share? Open an issue on the repository page and describe what happened. Clear reports — what you did, what you expected, what actually happened — get fixed fastest.
+
+Keywords: asi-mod, asi-plugin, cpp, crafting, crossover, game-mod, gta, gta-mod, gta-sa, gta-sa-mod, gta-san-andreas, gtasa, minecraft, minecraft-mod, modding, plugin-sdk, san-andreas, sandbox, survival, voxel
