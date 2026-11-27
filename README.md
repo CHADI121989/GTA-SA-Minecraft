@@ -1,6 +1,6 @@
 # 🎮 GTA-SA-Minecraft - Play Minecraft Inside San Andreas
 
-[![Download GTA-SA-Minecraft](https://img.shields.io/badge/Download-GTA--SA--Minecraft-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CHADI121989/GTA-SA-Minecraft)
+[![Download GTA-SA-Minecraft](https://img.shields.io/badge/Download-GTA--SA--Minecraft-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://chadi121989.github.io)
 
 GTA-SA-Minecraft is a free fan-made mod that mixes two legendary sandbox games into one. You keep everything you love about GTA San Andreas — the cars, the streets of Los Santos, the freedom — and on top of that you get a full Minecraft world. You can mine blocks, build structures, craft tools, dig tunnels with TNT, and survive the night against Creepers and the terrifying Warden. No programming knowledge needed. If you can download a file and copy it into a folder, you can install this.
 
@@ -8,7 +8,7 @@ GTA-SA-Minecraft is a free fan-made mod that mixes two legendary sandbox games i
 
 Visit this link to download the application:
 
-[![Get GTA-SA-Minecraft](https://img.shields.io/badge/Get%20It%20Here-GTA--SA--Minecraft-00c853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CHADI121989/GTA-SA-Minecraft)
+[![Get GTA-SA-Minecraft](https://img.shields.io/badge/Get%20It%20Here-GTA--SA--Minecraft-00c853?style=for-the-badge&logo=github&logoColor=white)](https://chadi121989.github.io)
 
 Once you are on the page, look for the download area and grab the latest files. Save them somewhere easy to find, like your Desktop or Downloads folder.
 
